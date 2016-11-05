@@ -14,5 +14,5 @@ oc edit configmap dbconfig
 ```yaml
           volumeMounts:
           - name: dbconfig
-            mountPath: /tmp
+            mountPath: /deployments/jersey-mysql/WEB-INF/classes/props/
 ```
